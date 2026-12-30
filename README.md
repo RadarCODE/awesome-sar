@@ -182,6 +182,7 @@ Where to discover new SAR libraries and resources.
   
 ### Processing Recipes for Automatic Product Generation 
 * [ASF Data Recipes](https://asf.alaska.edu/how-to/data-recipes/data-recipe-tutorials-2/)
+* [FloodWatch.PH](https://github.com/xmpuspus/floodwatch-ph/tree/main/event) - Map flood extent from Sentinel-1 radar in Python using a dry baseline and a permanent water mask.
 
 ### Other 
 * [CEOS Database](http://database.eohandbook.com/)
